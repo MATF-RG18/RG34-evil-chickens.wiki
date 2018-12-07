@@ -1,1 +1,1 @@
-![](https://github.com/MATF-RG18/RG34-evil-chickens/blob/master/3.jpg)
+https://github.com/MATF-RG18/RG34-evil-chickens/blob/master/3.png
